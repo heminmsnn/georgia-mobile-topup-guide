@@ -1,4 +1,6 @@
-# 在格鲁吉亚怎么充话费、查余额
+# 格鲁吉亚话费充值支持 U（USDT）付款｜附三家运营商余额查询方法
+
+**在 GeoTopUp，可以用 U（USDT）给 Magti 红卡、Cellfie 粉卡和 Silknet 蓝卡充话费。** 下单时选要充多少拉里（GEL），付款时选 USDT。[用 USDT 充话费](https://chonghuafei.top/#recharge)
 
 这份中文指南由格鲁吉亚话费充值服务 GeoTopUp 编写。无论是旅行中给自己的 SIM 卡续流量，还是替住在格鲁吉亚的家人充话费，都可以先用运营商提供的方式查一次余额。这样既知道该充多少，付完款也有个对照。
 
@@ -8,17 +10,17 @@
 
 | 当前运营商 | 中文俗称 | 在手机上查什么 | 查看可充面额和下单步骤 |
 | --- | --- | --- | --- |
-| 🔴 Magti | 红卡 | 在拨号键盘输入 `*111*1#` 并呼出，可查话费余额，也可登录 MyMagti。[Magti 官方余额说明](https://www.magticom.ge/en/mobile/mobile-services/other-mobile-services/balance-check) | [Magti 中文充值指南](https://chonghuafei.top/magti/) |
-| 🩷 Cellfie | 粉卡 | 拨 `*102#` 查主账户余额，拨 `*155#` 查当前资费套餐剩余的分钟、短信和流量。另购的流量包有单独的指令。[Cellfie 官方查询指令表](https://cellfie.ge/en/private-customers/useful-combination) | [Cellfie 中文充值指南](https://chonghuafei.top/cellfie/) |
-| 🔵 Silknet | 蓝卡 | 打开 MySilknet，选中刚充值的手机账户查看余额。绑定了多个账户时，先核对号码。[MySilknet 官方应用说明](https://silknet.com/en/personal/digital-products/apps/my-silknet) | [Silknet 中文充值指南](https://chonghuafei.top/silknet/) |
+| <img src="assets/magti-red.png" alt="" width="14" height="14">&nbsp;Magti | 红卡 | 在拨号键盘输入 `*111*1#` 并呼出，可查话费余额，也可登录 MyMagti。[Magti 官方余额说明](https://www.magticom.ge/en/mobile/mobile-services/other-mobile-services/balance-check) | [Magti 中文充值指南](https://chonghuafei.top/magti/) |
+| <img src="assets/cellfie-pink.png" alt="" width="14" height="14">&nbsp;Cellfie | 粉卡 | 拨 `*102#` 查主账户余额，拨 `*155#` 查当前资费套餐剩余的分钟、短信和流量。另购的流量包有单独的指令。[Cellfie 官方查询指令表](https://cellfie.ge/en/private-customers/useful-combination) | [Cellfie 中文充值指南](https://chonghuafei.top/cellfie/) |
+| <img src="assets/silknet-blue.png" alt="" width="14" height="14">&nbsp;Silknet | 蓝卡 | 打开 MySilknet，选中刚充值的手机账户查看余额。绑定了多个账户时，先核对号码。[MySilknet 官方应用说明](https://silknet.com/en/personal/digital-products/apps/my-silknet) | [Silknet 中文充值指南](https://chonghuafei.top/silknet/) |
 
 ## 缺的是话费，还是流量？
 
 假设你在第比利斯旅行，手机提示 Cellfie 流量用完了。连上住处的 Wi-Fi，先在 MyCellfie 里看主账户还剩多少拉里，再查想用的流量包价格和有效期。如果余额够，可以直接在应用里开通合适的套餐。如果余额不足，先补话费，再回到应用确认套餐已生效、可用流量已更新。你在充值页选的 GEL 数额会充入话费账户，流量额度和有效期由所选套餐决定。[MyCellfie 官方应用说明](https://cellfie.ge/en/apps)
 
-## 下单时看清两笔金额
+## 怎么用 U（USDT）付款？
 
-在 GeoTopUp 上，**充值面额**用格鲁吉亚拉里（GEL，符号 ₾）表示。比如选 10 GEL，表示要给手机账户充入 10 拉里。**实际应付金额**在付款页面单列。先对照币种和完整金额，再确认付款。[GeoTopUp 中文充值入口](https://chonghuafei.top/)
+例如，想给手机充 **10 GEL**，就在充值页选择 **10 拉里**。确认订单后，在付款页选择可用的 USDT 网络。打开钱包，选相同的网络，复制订单的收款地址和完整应付金额，保留全部小数位后再转账。手机收到的是 10 拉里话费，钱包转出多少 U 以该笔订单显示为准。[GeoTopUp 付款说明](https://chonghuafei.top/help/)
 
 填写号码时，页面接受带格鲁吉亚区号 `+995` 的号码，也接受本地号码。确认页面显示的号码、当前运营商和 GEL 面额后，保存自己设置的查询码。查询码区分大小写，之后会用它找回订单。
 
